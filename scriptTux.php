@@ -1,6 +1,6 @@
 <?php
 $user_prompt = "root@chmod0777:~$ whoami";
-$last_prompt = 'root@chmod0777:~$ <a style="color: black;" href="https://github.com/ShellBypassID/scriptindex">Gotchu!</a>';
+$last_prompt = 'root@chmod0777:~$ <a style="color: black;" href="https://github.com/ShellBypassID/scriptindex/blob/main/scriptTux.php">Gotchu!</a>';
 function getSystemInfo() {
     $user = get_current_user();
     if (function_exists('exec')) {
